@@ -1,0 +1,18 @@
+{
+  "errorDefault": "Ocurrió un error inesperado",
+
+  "errorAuthUnauthorized": "No autorizado",
+  "errorAuthInvalidToken": "Token inválido",
+  "errorAuthAccessDenied": "Acceso denegado",
+  "errorAuthUserNotFound": "Usuario no encontrado",
+
+  "errorValidationRequired": "Este campo es obligatorio",
+  "errorValidationInvalidEmail": "Email inválido",
+  "errorValidationMinLength": "Debe tener al menos {{min}} caracteres",
+  "errorValidationExactLength": "Debe tener exactamente {{chars}} caracteres",
+
+  "errorServerInternalError": "Error interno del servidor",
+  "errorServerNotFound": "Recurso no encontrado",
+  "errorServerInvalidRequest": "Solicitud inválida",
+  "errorServerUnprocessableEntity": "No fue posible procesar la entidad"
+}

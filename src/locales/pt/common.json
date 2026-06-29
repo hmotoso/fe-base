@@ -1,0 +1,15 @@
+{
+  "save": "Salvar",
+  "saving": "Salvando...",
+  "cancel": "Cancelar",
+  "confirm": "Confirmar",
+  "add": "Adicionar",
+  "edit": "Editar",
+  "delete": "Excluir",
+  "back": "Voltar",
+  "loading": "Carregando...",
+  "actions": "Ações",
+  "yes": "Sim",
+  "no": "Não",
+  "sessionExpired": "Sua sessão expirou. Faça login novamente."
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Iniciar sesión",
+  "email": "Correo electrónico",
+  "password": "Contraseña",
+  "submit": "Iniciar sesión",
+  "submitting": "Iniciando sesión...",
+  "errorInvalidCredentials": "Correo electrónico o contraseña inválidos."
+}

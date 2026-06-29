@@ -1,0 +1,15 @@
+{
+  "save": "Guardar",
+  "saving": "Guardando...",
+  "cancel": "Cancelar",
+  "confirm": "Confirmar",
+  "add": "Añadir",
+  "edit": "Editar",
+  "delete": "Eliminar",
+  "back": "Volver",
+  "loading": "Cargando...",
+  "actions": "Acciones",
+  "yes": "Sí",
+  "no": "No",
+  "sessionExpired": "Tu sesión ha expirado. Inicia sesión nuevamente."
+}

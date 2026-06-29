@@ -1,0 +1,8 @@
+{
+  "title": "Entrar",
+  "email": "E-mail",
+  "password": "Senha",
+  "submit": "Entrar",
+  "submitting": "Entrando...",
+  "errorInvalidCredentials": "E-mail ou senha inválidos."
+}
